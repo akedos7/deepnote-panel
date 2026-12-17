@@ -1,5 +1,5 @@
-// Basit PWA servis calisani: once agdan dener (taze veri), ag yoksa son kopyayi gosterir.
-const C='dindot-v1';
+// Once agdan (taze veri), ag yoksa son kopya.
+const C='dindot-v2';
 self.addEventListener('install',e=>self.skipWaiting());
 self.addEventListener('activate',e=>self.clients.claim());
 self.addEventListener('fetch',e=>{if(e.request.method!=='GET')return;
